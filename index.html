@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Página personal de Jesús Córdova, desarrollador frontend en formación."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Funnel+Sans&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Mi información</title>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">
+          ☰
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#sobre_mi">Sobre mi</a>
+          <a href="#formacion">Formación</a>
+          <a href="#intereses">Intereses</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero-img">
+        <div class="hero-text">
+          <h2>Jesús Córdova</h2>
+          <p>Ingeniero de Sistemas | Frontend Developer</p>
+          <div class="hero-botones">
+            <a href="#contacto" class="hero-cta hero-cta--primario">Hablemos</a>
+            <a
+              href="cv-jesus-cordova.pdf"
+              download
+              class="hero-cta hero-cta--secundario"
+              >Descargar CV</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <section id="sobre_mi">
+        <h2>Sobre mi</h2>
+        <div class="contenido-seccion">
+          <img src="img/yo.jpg" alt="Foto personal" class="foto-perfil" />
+          <div class="texto">
+            <p>
+              Soy <strong>Jesús Córdova</strong>, ingeniero de sistemas de
+              Cumaná, Venezuela. Combino una base técnica sólida en
+              instrumentación y control con una pasión creciente por el
+              desarrollo frontend.
+            </p>
+            <p>
+              Durante mi carrera diseñé un sistema de gestión web completo para
+              una clínica dental como tesis de grado, y participé en una
+              consultoría de planificación estratégica donde optimicé procesos
+              operativos con enfoque tecnológico.
+            </p>
+            <p>
+              Actualmente estoy enfocado en convertirme en desarrollador
+              frontend profesional. Busco oportunidades donde pueda aportar
+              lógica de sistemas, atención al detalle y ganas de aprender. Si
+              necesitas alguien que resuelva problemas con código limpio,
+              hablemos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacion">
+        <h2>Formación</h2>
+        <div class="formacion-bloques">
+          <div class="formacion-item">
+            <span class="formacion-fecha">2019 — 2025</span>
+            <h3>Ingeniería de Sistemas</h3>
+            <p class="formacion-inst">
+              Universidad de Oriente · Núcleo Anzoátegui · Barcelona, Venezuela
+            </p>
+            <p>
+              Formación en diseño de software, bases de datos relacionales y
+              planificación estratégica. Desarrollé una tesis de grado completa:
+              un sistema web de gestión para clínica dental con PostgreSQL y
+              modelado UML. Seis años de perseverancia, incluyendo el periodo de
+              pandemia.
+            </p>
+          </div>
+
+          <div class="formacion-item">
+            <span class="formacion-fecha">2019</span>
+            <h3>Técnico Medio en Instrumentación y Control</h3>
+            <p class="formacion-inst">
+              U.E. Fe y Alegría "San Luis" · Cumaná, Venezuela
+            </p>
+            <p>
+              Base técnica previa en automatización, lógica de control y
+              resolución de problemas industriales. Esta formación me dio una
+              perspectiva práctica que ahora aplico al desarrollo frontend,
+              especialmente en la lógica de programación y la atención al
+              detalle.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="intereses">
+        <h2>Intereses</h2>
+        <div class="contenido-seccion">
+          <img
+            src="img/intereses.avif"
+            alt="Una persona rodeada de hobbies"
+            loading="lazy"
+          />
+          <div class="texto">
+            <p>
+              A continuación desgloso una lista de algunas de las cosas que me
+              gustan
+            </p>
+            <ul>
+              <li>Leer</li>
+              <li>Escuchar música</li>
+              <li>Los animales, en especial los perros</li>
+              <li>Jugar videojuegos</li>
+              <li>
+                Los deportes, particularmente el futbol (Hincha del Real Madrid)
+              </li>
+              <li>
+                Escuchar personas hablando en otro idioma (aunque no entienda
+                nada 😂)
+              </li>
+              <li>El idioma ingles</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <div class="habilidades-grid">
+          <div class="habilidad-card">
+            <span class="habilidad-icono">🌐</span>
+            <h3>HTML5</h3>
+            <p>
+              Estructura semántica, formularios, SEO básico y accesibilidad.
+            </p>
+          </div>
+          <div class="habilidad-card">
+            <span class="habilidad-icono">🎨</span>
+            <h3>CSS3</h3>
+            <p>Flexbox, Grid, diseño responsive, variables y animaciones.</p>
+          </div>
+          <div class="habilidad-card">
+            <span class="habilidad-icono">⚡</span>
+            <h3>JavaScript</h3>
+            <p>
+              Manipulación del DOM, eventos, lógica interactiva y consumo de
+              APIs.
+            </p>
+          </div>
+          <div class="habilidad-card">
+            <span class="habilidad-icono">🐍</span>
+            <h3>Python</h3>
+            <p>
+              Lógica de programación, estructuras de datos y automatización de
+              tareas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyectos">
+        <h2>Proyectos</h2>
+
+        <div class="proyecto-card">
+          <h3>Sistema de Información Web — Clínica Dental</h3>
+          <p class="proyecto-tag">Tesis de Grado</p>
+          <p>
+            Diseño completo de sistema para gestión de pacientes y citas
+            médicas. Modelado de base de datos relacional en PostgreSQL,
+            diagramas UML y prototipado funcional con Reflex (Python).
+          </p>
+        </div>
+
+        <div class="proyecto-card">
+          <h3>Consultoría en Planificación Estratégica</h3>
+          <p class="proyecto-tag">Práctica Profesional</p>
+          <p>
+            Análisis situacional de empresa real para detectar cuellos de
+            botella operativos. Elaboración de matrices FODA, diagramas de
+            proceso y propuesta de mejoras tecnológicas con plan de acción
+            ejecutable.
+          </p>
+        </div>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>¿Tienes un proyecto o quieres saludar? ¡Escríbeme!</p>
+        <form action="https://formspree.io/f/TU_ID_AQUI" method="POST">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              required
+              placeholder="Tu nombre"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="tu@email.com"
+            />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              required
+              placeholder="¿En qué puedo ayudarte?"
+            ></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar Mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Contáctame en mis Redes Sociales</p>
+      <div class="links">
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/jesus45442/" target="_blank">
+              <img src="img/insta.png" alt="Instagram" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.facebook.com/jesusgabriel.cordova.9"
+              target="_blank"
+            >
+              <img src="img/facebook.png" alt="Facebook" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/jes%C3%BAs-c%C3%B3rdova-ing-sistemas/"
+              target="_blank"
+            >
+              <img src="img/linkedin-app-icon.webp" alt="LinkedIn" />
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@jesuscordova1535" target="_blank">
+              <img src="img/youtube.png" alt="Youtube" />
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Jesus45442" target="_blank">
+              <img src="img/github.png" alt="GitHub" />
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://discord.com/users/765933231459270687"
+              target="_blank"
+            >
+              <img src="img/discordia.png" alt="Discord" />
+            </a>
+          </li>
+        </ul>
+      </div>
+      <p>Copyright © 2026 Yisuscorp, Inc. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+      // Menú hamburguesa
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.getElementById("navLinks").classList.remove("active");
+        });
+      });
+
+      // Formulario
+      const form = document.querySelector("form");
+      if (form) {
+        form.addEventListener("submit", function (e) {
+          setTimeout(() => {
+            alert(
+              "¡Mensaje enviado! Te responderé pronto. Gracias por escribirme.",
+            );
+            form.reset();
+          }, 100);
+        });
+      }
+
+      // ===== SCROLL REVEAL =====
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("active");
+            }
+          });
+        },
+        {
+          threshold: 0.15,
+          rootMargin: "0px 0px -50px 0px",
+        },
+      );
+
+      // Secciones
+      document.querySelectorAll("section").forEach((el) => {
+        el.classList.add("reveal-section");
+        observer.observe(el);
+      });
+
+      // Cards de habilidades (por separado para el stagger)
+      document.querySelectorAll(".habilidad-card").forEach((el) => {
+        el.classList.add("reveal-card");
+        observer.observe(el);
+      });
+
+      // Resaltar link activo al scrollear
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll(".nav-links a");
+
+      const navObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute("id");
+              navLinks.forEach((link) => {
+                link.style.color = "";
+                if (link.getAttribute("href") === "#" + id) {
+                  link.style.color = "var(--color-acento)";
+                }
+              });
+            }
+          });
+        },
+        { threshold: 0.5 },
+      );
+
+      sections.forEach((section) => navObserver.observe(section));
+    </script>
+  </body>
+</html>
